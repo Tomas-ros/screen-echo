@@ -1,0 +1,5 @@
+pillow==12.1.1
+ollama==0.6.1
+keyboard==0.13.5
+playsound3==3.3.1
+piper-tts==1.4.1
