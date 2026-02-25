@@ -3,6 +3,5 @@ venv/
 env/
 __pycache__/
 
-
 logs/program/*.log
-logs/speech/*.log
+logs/speech/*.wav
