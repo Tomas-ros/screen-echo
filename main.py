@@ -82,7 +82,7 @@ def on_exit():
 
     logger.info("Session terminated by user")
 
-    sound_files = 'logs/speech/*'
+    sound_files = 'logs/speech/*.wav'
     r = glob.glob(sound_files)
     for i in r:
         os.remove(i)
